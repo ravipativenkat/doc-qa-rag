@@ -1,0 +1,26 @@
+Company Handbook: Remote Work Policy
+
+Section 1: Eligibility
+All full-time employees who have completed their 90-day probationary period
+are eligible to apply for remote work. Requests must be submitted to a
+direct manager at least two weeks in advance.
+
+Section 2: Work Hours
+Remote employees are expected to be available during core hours, 10 AM to
+4 PM in their local time zone. Outside of core hours, employees may set
+their own schedule as long as weekly deliverables are met.
+
+Section 3: Equipment
+The company provides a laptop and a one-time $300 stipend for home office
+setup (desk, chair, monitor). Employees are responsible for maintaining a
+stable internet connection of at least 25 Mbps.
+
+Section 4: Communication
+Remote employees must be reachable on Slack during core hours and are
+expected to attend all scheduled video meetings with cameras on unless
+otherwise agreed with their manager.
+
+Section 5: Performance Reviews
+Remote employees are evaluated using the same criteria as in-office staff.
+Reviews occur quarterly and include a self-assessment, manager feedback,
+and a goal-setting session for the next quarter.

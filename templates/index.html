@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Q&A</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="masthead-inner">
+        <span class="kicker">reference desk</span>
+        <h1>Ask the document.</h1>
+        <p class="sub">Upload a file. It gets split, indexed, and searched — so answers come from the page, not a guess.</p>
+      </div>
+    </header>
+
+    <main class="desk">
+      <section class="pane pane-upload" id="uploadPane">
+        <h2>1 · Bring a document</h2>
+        <label class="dropzone" id="dropzone">
+          <input type="file" id="fileInput" accept=".txt,.pdf,.docx" hidden>
+          <span class="dz-icon">＋</span>
+          <span class="dz-text">Drop a .txt, .pdf, or .docx — or click to browse</span>
+        </label>
+        <div class="status" id="uploadStatus"></div>
+        <ul class="doc-list" id="docList"></ul>
+      </section>
+
+      <section class="pane pane-chat" id="chatPane">
+        <h2>2 · Ask it something</h2>
+        <div class="chat-log" id="chatLog">
+          <div class="empty-note">No document loaded yet. Upload one on the left to begin.</div>
+        </div>
+        <form class="asker" id="askForm">
+          <input type="text" id="questionInput" placeholder="What does the document say about…" autocomplete="off" disabled>
+          <button type="submit" id="askBtn" disabled>Ask</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <span>chunked · embedded · retrieved · answered</span>
+    </footer>
+  </div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
